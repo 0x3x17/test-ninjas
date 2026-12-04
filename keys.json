@@ -1,17 +1,15 @@
 [
   {
     "key": "4912715018189642394",
-    "user": "PoyLuvsU",
-    "plan": "Lifetime",
-    "expires": "Never",
-    "status": "Active"
+    "expires": "2030-10-01T12:00:00Z",
+    "user": "Poypoy",
+    "admin": true
   },
   {
     "key": "4913900376976118785",
+    "expires": "2030-10-01T12:00:00Z",
     "user": "SlockOne",
-    "plan": "Lifetime",
-    "expires": "Never",
-    "status": "Active"
+    "admin": true
   },
 ]
 
